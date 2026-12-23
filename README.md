@@ -2,11 +2,9 @@
 
 A modular engineering workbench for AV commissioning, integration and troubleshooting.
 
-## Downloads
+[Browse the module catalogue](https://alfie1706.github.io/dbench-releases/) · [Releases](https://github.com/alfie1706/dbench-releases/releases)
 
-Visit the [Releases page](https://github.com/alfie1706/dbench-releases/releases) to download d&bench for Windows and macOS.
-
-Individual modules are available through the application.
+The website lists macOS and Windows downloads as they become available. Preview listings have no public package yet.
 
 ## Copyright
 

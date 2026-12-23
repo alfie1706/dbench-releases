@@ -1,0 +1,32 @@
+{
+  "apc-pdu-labeler": {
+    "name": "APC PDU Labeller",
+    "description": "Discover outlet names, review and apply changes on supported APC switched PDUs.",
+    "icon": "power"
+  },
+  "cisco-config-downloader": {
+    "name": "Cisco Config Downloader",
+    "description": "Download running configurations and review CDP neighbours over SSH.",
+    "icon": "switch"
+  },
+  "kairos-control-explorer": {
+    "name": "Kairos Control Explorer",
+    "description": "Explore the Kairos object model and control reviewed members.",
+    "icon": "waveform"
+  },
+  "matrox-config-downloader": {
+    "name": "ConvertIP",
+    "description": "Download ConvertIP JSON settings or review and apply batch changes.",
+    "icon": "download"
+  },
+  "st2110-bandwidth": {
+    "name": "ST 2110 Bandwidth Calculator",
+    "description": "Plan video, audio and ancillary traffic across media networks.",
+    "icon": "sliders"
+  },
+  "test-card-generator": {
+    "name": "Test Card Generator",
+    "description": "Design alignment grids, colour bars and overlapping projector outputs.",
+    "icon": "monitor"
+  }
+}
