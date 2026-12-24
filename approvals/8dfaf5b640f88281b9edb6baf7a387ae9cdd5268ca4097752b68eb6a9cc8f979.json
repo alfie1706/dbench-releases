@@ -1,0 +1,33 @@
+{
+  "assets": {
+    "catalogue.json": {
+      "sha256": "89d96afd3a15ef70e8c1ffcb16d108e4a921031e178bde0c4dcc1216c3247c91",
+      "size_bytes": 11166
+    },
+    "library.json": {
+      "sha256": "17096a629c1fa5e55fea6c49bba513fb358a16dc967a9fe56e1f74161f993a21",
+      "size_bytes": 4432
+    },
+    "st2110-bandwidth-v0.2.0-macos-aarch64.dbench-module": {
+      "sha256": "d55a2485d10be07b35621b994af527fa5dd281deb37b038316ae23ec9380cc88",
+      "size_bytes": 8561675
+    },
+    "st2110-bandwidth-v0.2.0-macos-aarch64.json": {
+      "sha256": "160acd6061791837b640468c79a814cfbffde062229188942b3196c323257b4e",
+      "size_bytes": 8522
+    },
+    "st2110-bandwidth-v0.2.0-windows-x86_64.dbench-module": {
+      "sha256": "ffb345d5cd6953d0f42064b3947ab7c23de9002c8b06bf88325135789670e1a5",
+      "size_bytes": 8066279
+    },
+    "st2110-bandwidth-v0.2.0-windows-x86_64.json": {
+      "sha256": "501b158b6241caa1e54b6c54663bf1c7590d92f6cb56361afd193ed105c4949d",
+      "size_bytes": 4108
+    }
+  },
+  "product": "modules",
+  "release": "catalogue-2",
+  "versions": {
+    "st2110-bandwidth": "0.2.0"
+  }
+}
