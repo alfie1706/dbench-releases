@@ -1,0 +1,50 @@
+{
+  "assets": {
+    "catalogue.json": {
+      "sha256": "58c2a3adeb7341958240852cb90dee94fe4a068e862762748187970a83686679",
+      "size_bytes": 11166
+    },
+    "library.json": {
+      "sha256": "23962ed6e66d0fda922c1c968aa53d322aed2c42f0ec5ea9fe8714e4edf30300",
+      "size_bytes": 4437
+    },
+    "matrox-config-downloader-v0.4.0-macos-aarch64.dbench-module": {
+      "sha256": "1e661e3128f141032333a6f8785d37322d08e380c88b177e0c2fdc5b08e1d8aa",
+      "size_bytes": 8775259
+    },
+    "matrox-config-downloader-v0.4.0-macos-aarch64.json": {
+      "sha256": "ad50f16495f048ed7b6da86b18c555f5673ce9925ad043aab81cc423cf94bc8f",
+      "size_bytes": 8530
+    },
+    "matrox-config-downloader-v0.4.0-windows-x86_64.dbench-module": {
+      "sha256": "e44c1bbc2d6712356fa8636554daf174ef2cf432ce66bb612cff09d40377432d",
+      "size_bytes": 8285084
+    },
+    "matrox-config-downloader-v0.4.0-windows-x86_64.json": {
+      "sha256": "4aeab94962b870cacd79b0e80ba558a2f7a809bce1543cd4d889a7f94351e0ac",
+      "size_bytes": 4116
+    },
+    "st2110-bandwidth-v0.2.0-macos-aarch64.dbench-module": {
+      "sha256": "d55a2485d10be07b35621b994af527fa5dd281deb37b038316ae23ec9380cc88",
+      "size_bytes": 8561675
+    },
+    "st2110-bandwidth-v0.2.0-macos-aarch64.json": {
+      "sha256": "160acd6061791837b640468c79a814cfbffde062229188942b3196c323257b4e",
+      "size_bytes": 8522
+    },
+    "st2110-bandwidth-v0.2.0-windows-x86_64.dbench-module": {
+      "sha256": "f8d2bf4cd85da7083d00a19599b22a0a3c00cd5e0641fe08798346e974d7eeaf",
+      "size_bytes": 8066279
+    },
+    "st2110-bandwidth-v0.2.0-windows-x86_64.json": {
+      "sha256": "ed30a46aaa0d8cfe76db07b798cefcbd0a98fbb2885fe2482c8cc67c22c16d07",
+      "size_bytes": 4108
+    }
+  },
+  "product": "modules",
+  "release": "catalogue-2",
+  "versions": {
+    "matrox-config-downloader": "0.4.0",
+    "st2110-bandwidth": "0.2.0"
+  }
+}
