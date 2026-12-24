@@ -1,0 +1,51 @@
+name: Notify publisher
+on:
+  pull_request:
+    branches: [main]
+    types: [closed]
+  workflow_dispatch:
+    inputs:
+      approval_pr:
+        description: Retry notification for a merged approval PR
+        type: string
+        required: true
+
+permissions: {}
+
+jobs:
+  notify:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event.pull_request.merged &&
+        github.event.pull_request.head.repo.full_name == github.repository &&
+        startsWith(github.event.pull_request.head.ref, 'release/')))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Validate approval reference
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number || inputs.approval_pr }}
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+        run: |
+          [[ "$PR_NUMBER" =~ ^[1-9][0-9]{0,14}$ ]] || exit 1
+          if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
+            [[ "$HEAD_REF" =~ ^release/[0-9a-f]{64}$ ]] || exit 1
+          fi
+      - uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349
+        id: dispatcher
+        with:
+          app-id: ${{ vars.DISPATCH_APP_ID }}
+          private-key: ${{ secrets.DISPATCH_APP_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: ${{ vars.SOURCE_REPOSITORY }}
+          permission-actions: write
+      - name: Request independent approval verification
+        env:
+          GH_TOKEN: ${{ steps.dispatcher.outputs.token }}
+          SOURCE: ${{ vars.SOURCE_REPOSITORY }}
+          PR_NUMBER: ${{ github.event.pull_request.number || inputs.approval_pr }}
+        run: |
+          [[ "$SOURCE" =~ ^[A-Za-z0-9_.-]+$ ]] || exit 1
+          gh api --silent --method POST "repos/$GITHUB_REPOSITORY_OWNER/$SOURCE/actions/workflows/promote.yml/dispatches" \
+            -f ref=main -f "inputs[approval_pr]=$PR_NUMBER"
