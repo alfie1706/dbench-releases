@@ -1,0 +1,33 @@
+{
+  "assets": {
+    "catalogue.json": {
+      "sha256": "63949e94f53b297cc5e795cd219518375130f5c56c2c48b98258a5909bf673c3",
+      "size_bytes": 11166
+    },
+    "library.json": {
+      "sha256": "88a8a2f94963e592e3b2aba2498b4e0760543f31e95875cec48d08ffe3c7b879",
+      "size_bytes": 4437
+    },
+    "matrox-config-downloader-v0.4.0-macos-aarch64.dbench-module": {
+      "sha256": "1e661e3128f141032333a6f8785d37322d08e380c88b177e0c2fdc5b08e1d8aa",
+      "size_bytes": 8775259
+    },
+    "matrox-config-downloader-v0.4.0-macos-aarch64.json": {
+      "sha256": "ad50f16495f048ed7b6da86b18c555f5673ce9925ad043aab81cc423cf94bc8f",
+      "size_bytes": 8530
+    },
+    "matrox-config-downloader-v0.4.0-windows-x86_64.dbench-module": {
+      "sha256": "640f916354b7c199798c2551f0020d122721b0acfd2e79f4942a52bed61a5472",
+      "size_bytes": 8285085
+    },
+    "matrox-config-downloader-v0.4.0-windows-x86_64.json": {
+      "sha256": "3e13960369e91c25edba8b190766cac9cb6652d5d862fd66aaab717ca30f56ad",
+      "size_bytes": 4116
+    }
+  },
+  "product": "modules",
+  "release": "catalogue-3",
+  "versions": {
+    "matrox-config-downloader": "0.4.0"
+  }
+}
