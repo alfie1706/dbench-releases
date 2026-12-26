@@ -1,0 +1,33 @@
+{
+  "assets": {
+    "catalogue.json": {
+      "sha256": "e1a6225a1d05e9097dde1f0ee11631cdfc266431dfa4b48e1c4e1501ffa576a0",
+      "size_bytes": 12916
+    },
+    "library.json": {
+      "sha256": "48962f3b7a2f6d145b5d3c2a70fbe6e6b7ce2d665a9154017b13ca16aa00c717",
+      "size_bytes": 5160
+    },
+    "network-toolbox-v0.2.10-macos-aarch64.dbench-module": {
+      "sha256": "41f6c0d6a644116f44a786d812a9d3467852815fab837488d296391c80593789",
+      "size_bytes": 9366491
+    },
+    "network-toolbox-v0.2.10-macos-aarch64.json": {
+      "sha256": "faaf20a1e57ea96745274f122ea8555b3396b141d369ca4526f873aab3dec48d",
+      "size_bytes": 10704
+    },
+    "network-toolbox-v0.2.10-windows-x86_64.dbench-module": {
+      "sha256": "c566ed17a4e2246a526a6e6e787ac0953bab6639afcb3a80b94dfead5557ea2d",
+      "size_bytes": 8928979
+    },
+    "network-toolbox-v0.2.10-windows-x86_64.json": {
+      "sha256": "57ff46462ff366fb9d2a16ab47a0d4935d8cf9915615e0c9ed9eb049fc847f3f",
+      "size_bytes": 6130
+    }
+  },
+  "product": "modules",
+  "release": "catalogue-4",
+  "versions": {
+    "network-toolbox": "0.2.10"
+  }
+}
