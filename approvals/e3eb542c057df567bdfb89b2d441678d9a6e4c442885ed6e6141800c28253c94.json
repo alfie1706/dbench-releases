@@ -1,0 +1,23 @@
+{
+  "assets": {
+    "SHA256SUMS": {
+      "sha256": "7a9c5751697e94b43dc1f456b91bb4e38807c7c3239b78b7a1aee26898b23924",
+      "size_bytes": 183
+    },
+    "dbench-macos-aarch64.zip": {
+      "sha256": "55a88193fdad54731a02b30cd2efded2c49226f72c069f4dd371afd99251a300",
+      "size_bytes": 5690181
+    },
+    "dbench-windows-x86_64.zip": {
+      "sha256": "1dfd618b3e6cfe5b013fb0cfe11d6fca0855be3cc0348e3c483834f6eb16800a",
+      "size_bytes": 5893314
+    }
+  },
+  "notice": "**Unsigned desktop release** \u2014 macOS uses an ad hoc signature without Apple notarisation. Windows has no publisher signature.\n\nDownload the ZIP for your platform and compare its SHA-256 digest with the approved checksums before opening it. Extract the ZIP first. On Apple silicon, move d&bench.app to Applications. On Windows x64, launch dbench.exe. If your system blocks the app, consult your administrator. Keep platform security protections enabled. Module and catalogue signatures are still required.",
+  "platform_signing": "unsigned",
+  "product": "desktop",
+  "release": "core-v0.3.0",
+  "versions": {
+    "desktop": "0.3.0"
+  }
+}
