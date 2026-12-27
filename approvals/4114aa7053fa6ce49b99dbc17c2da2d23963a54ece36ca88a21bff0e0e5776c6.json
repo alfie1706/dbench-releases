@@ -1,0 +1,39 @@
+{
+  "assets": {
+    "SHA256SUMS": {
+      "sha256": "13235e4a0514aa5b08d37cee8f642331981b0ba02644c3f0a8604edc17b43d53",
+      "size_bytes": 520
+    },
+    "dbench-macos-aarch64.dmg": {
+      "sha256": "96240efe576cd3c16985162fc1ac4213f95d0d867c88e3a1ef99589e047359c2",
+      "size_bytes": 7415383
+    },
+    "dbench-macos-aarch64.zip": {
+      "sha256": "019737eb6c040964e61237738b2e40a2069baaabf9e8d97b6b58edd48a8f2fec",
+      "size_bytes": 6850278
+    },
+    "dbench-setup.exe": {
+      "sha256": "2c99dd86aba54cc9c005a503f399ffa9018e545965cc1d87bfe86deea0ebfe29",
+      "size_bytes": 7187245
+    },
+    "dbench-windows-x86_64.zip": {
+      "sha256": "60a13cb3f05b91df30eb695e0749fb3a67ec84acaef683c5798af9a931b2733d",
+      "size_bytes": 7101268
+    },
+    "dbench.app.tar.gz": {
+      "sha256": "f93c74f7bef0261da9a5d44a004029e00566a4b1f1d9d94f5d573f15c0e18c6a",
+      "size_bytes": 6829369
+    },
+    "updater.json": {
+      "sha256": "c60bc427527465b63f93959e6a3022b60349a6f14b2d0dd4e0b60395f08f640b",
+      "size_bytes": 1787
+    }
+  },
+  "notice": "**Unsigned desktop release** \u2014 macOS uses an ad hoc signature without Apple notarisation. Windows has no publisher signature.\n\nCompare your download with the approved SHA-256 checksums before opening it. On Apple silicon, open the DMG, drag d&bench into Applications and launch it there. On Windows x64, use dbench-setup.exe for automatic updates. If your system blocks the app, consult your administrator. Keep platform security protections enabled. Module and catalogue signatures are still required.",
+  "platform_signing": "unsigned",
+  "product": "desktop",
+  "release": "core-v0.4.2",
+  "versions": {
+    "desktop": "0.4.2"
+  }
+}
