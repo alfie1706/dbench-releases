@@ -1,0 +1,33 @@
+{
+  "assets": {
+    "catalogue.json": {
+      "sha256": "dc60e720d80e3abc1f873c3435082ab64051ec932863cb605b5e6cbc602492db",
+      "size_bytes": 14586
+    },
+    "library.json": {
+      "sha256": "1780efd6f722c9743cd0f70a36a8273598fad92d691186dd1a654248f78688e6",
+      "size_bytes": 5829
+    },
+    "vnc-viewer-v0.1.1-macos-aarch64.dbench-module": {
+      "sha256": "81a8667bd95a285fafb00c4bcb6c7c32d3b4559b8583cab8404235abfa7eaf6a",
+      "size_bytes": 12169356
+    },
+    "vnc-viewer-v0.1.1-macos-aarch64.json": {
+      "sha256": "c9ca751b64412e32411346e3633a2f6a653feec480a24e3aef9743fa47828266",
+      "size_bytes": 9063
+    },
+    "vnc-viewer-v0.1.1-windows-x86_64.dbench-module": {
+      "sha256": "ce4937b572f72d21422504efc66a93a3cbd592ae3da65bfa417e4a738f8bcf43",
+      "size_bytes": 12034714
+    },
+    "vnc-viewer-v0.1.1-windows-x86_64.json": {
+      "sha256": "946f7c431f489826f6149bd120659491f50405ecbde40babfaee8d4de0191eea",
+      "size_bytes": 4826
+    }
+  },
+  "product": "modules",
+  "release": "catalogue-5",
+  "versions": {
+    "vnc-viewer": "0.1.1"
+  }
+}
